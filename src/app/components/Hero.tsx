@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "motion/react";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Box } from "lucide-react";
 import { Container } from "./primitives";
 import { SystemDiagram } from "./SystemDiagram";
 import { hero, profile } from "../data/content";
@@ -21,7 +21,7 @@ export function Hero() {
         };
 
   return (
-    <section id="top" className="relative flex min-h-svh flex-col overflow-hidden pt-28 pb-14 lg:pt-36 lg:pb-16">
+    <section id="top" className="relative flex min-h-svh flex-col overflow-hidden pt-20 pb-14 lg:pt-[5.5rem] lg:pb-16">
       {/* Architectural grid, fading toward the bottom */}
       <div
         aria-hidden="true"
@@ -29,6 +29,25 @@ export function Hero() {
       />
 
       <Container className="relative flex flex-1 flex-col">
+        {/* 3D Drive Portfolio shortcut — aligned directly beneath the header CTA */}
+        <motion.div {...enter(0.02)} className="mb-4 flex justify-end lg:mb-5">
+          <a
+            href={profile.drivefolio}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex h-9 items-center gap-2 rounded-[3px] border border-mint/50 bg-mint/10 px-4 font-mono text-[0.8125rem] font-medium tracking-[0.06em] uppercase text-mint transition-all duration-200 hover:border-mint hover:bg-mint/20"
+          >
+            <Box size={14} strokeWidth={1.75} aria-hidden="true" />
+            <span>3D Drive Portfolio</span>
+            <ArrowUpRight
+              size={14}
+              strokeWidth={1.75}
+              aria-hidden="true"
+              className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+            />
+          </a>
+        </motion.div>
+
         {/* Meta row */}
         <motion.div
           {...enter(0.05)}

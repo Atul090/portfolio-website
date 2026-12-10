@@ -32,6 +32,7 @@ export const profile = {
   linkedin: "https://linkedin.com/in/atuldeepsingh",
   linkedinHandle: "in/atuldeepsingh",
   blog: "https://blog.atuldeepsingh.com",
+  drivefolio: "https://drivefolio.atuldeepsingh.com",
   site: "https://atuldeepsingh.com",
   resume: resumePdf,
   resumeFileName: "Atul_Deep_Singh_Resume.pdf",
